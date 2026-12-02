@@ -1,4 +1,8 @@
 # Outflux - Migrate InfluxDB to TimescaleDB
+
+> [!WARNING]
+> This project is no longer maintained and the repository is archived. It is read-only and does not accept issues or pull requests.
+
 [![Go Report Card](https://goreportcard.com/badge/github.com/timescale/outflux)](https://goreportcard.com/report/github.com/timescale/outflux)
 
 
